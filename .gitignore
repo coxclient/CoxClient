@@ -4,3 +4,4 @@
 *.keystore
 *.jks
 .env
+server/
