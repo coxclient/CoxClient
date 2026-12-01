@@ -228,5 +228,15 @@
     "user": "",
     "orderId": "ORD-09A240",
     "createdAt": "2026-12-01T18:45:46.905Z"
+  },
+  {
+    "key": "COX-AFRE-B6BE-286E-AAB4",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T23:14:52.225Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T23:14:52.215Z"
   }
 ]
