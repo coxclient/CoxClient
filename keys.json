@@ -168,5 +168,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T14:29:58.491Z"
+  },
+  {
+    "key": "COX-AFRE-9757-08EE-14B8",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T14:30:24.789Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T14:30:24.789Z"
   }
 ]
