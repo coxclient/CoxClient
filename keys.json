@@ -198,5 +198,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T14:42:53.534Z"
+  },
+  {
+    "key": "COX-AFRE-E12F-33B1-AFA0",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T18:08:39.682Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-AA9000",
+    "createdAt": "2026-12-01T18:08:39.682Z"
   }
 ]
