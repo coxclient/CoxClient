@@ -218,5 +218,15 @@
     "user": "",
     "orderId": "ORD-791531",
     "createdAt": "2026-12-01T18:33:40.704Z"
+  },
+  {
+    "key": "COX-AFRE-FE72-08C1-CC16",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T18:45:46.905Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-09A240",
+    "createdAt": "2026-12-01T18:45:46.905Z"
   }
 ]
