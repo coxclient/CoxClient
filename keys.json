@@ -28,5 +28,15 @@
     "buyer": "122681529753647",
     "orderId": "ORD-4A6528",
     "createdAt": "2026-12-01T06:44:48.444Z"
+  },
+  {
+    "key": "COX-AFRE-9EE2-64A4-F72D",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T07:20:08.806Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-23429B",
+    "createdAt": "2026-12-01T07:20:08.806Z"
   }
 ]
