@@ -48,5 +48,15 @@
     "user": "",
     "orderId": "ORD-23429B",
     "createdAt": "2026-12-01T07:20:13.999Z"
+  },
+  {
+    "key": "COX-AFRE-E0BE-8DA2-E37F",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T07:24:08.029Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-DC0C84",
+    "createdAt": "2026-12-01T07:24:08.029Z"
   }
 ]
