@@ -98,5 +98,15 @@
     "user": "",
     "orderId": "ORD-18B959",
     "createdAt": "2026-12-01T08:26:32.860Z"
+  },
+  {
+    "key": "COX-AFRE-5440-0F47-E074",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T11:03:58.264Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T11:03:58.264Z"
   }
 ]
