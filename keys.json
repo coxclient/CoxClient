@@ -108,5 +108,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T11:03:58.264Z"
+  },
+  {
+    "key": "COX-AFRE-AA45-AE52-47ED",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T13:07:55.735Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-16BD5A",
+    "createdAt": "2026-12-01T13:07:55.735Z"
   }
 ]
