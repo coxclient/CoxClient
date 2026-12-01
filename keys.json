@@ -178,5 +178,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T14:30:24.789Z"
+  },
+  {
+    "key": "COX-AFRE-184E-7AF6-6273",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T14:30:42.174Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T14:30:42.174Z"
   }
 ]
