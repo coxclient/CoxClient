@@ -18,5 +18,15 @@
     "buyer": "122681529753647",
     "orderId": "ORD-78B4EC",
     "createdAt": "2026-12-01T06:23:58.837Z"
+  },
+  {
+    "key": "COX-AFRE-4224-5EEC-62F2",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T06:44:48.443Z",
+    "deviceId": "",
+    "buyer": "122681529753647",
+    "orderId": "ORD-4A6528",
+    "createdAt": "2026-12-01T06:44:48.444Z"
   }
 ]
