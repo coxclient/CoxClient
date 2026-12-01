@@ -38,5 +38,15 @@
     "user": "",
     "orderId": "ORD-23429B",
     "createdAt": "2026-12-01T07:20:08.806Z"
+  },
+  {
+    "key": "COX-AFRE-B542-B402-488A",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T07:20:14.000Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-23429B",
+    "createdAt": "2026-12-01T07:20:13.999Z"
   }
 ]
