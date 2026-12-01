@@ -248,5 +248,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T23:15:02.055Z"
+  },
+  {
+    "key": "COX-AFRE-C318-F7E5-BF31",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T23:24:43.890Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T23:24:43.879Z"
   }
 ]
