@@ -8,5 +8,15 @@
     "buyer": "122681529753647",
     "orderId": "ORD-0C9600",
     "createdAt": "2026-12-01T06:17:55.509Z"
+  },
+  {
+    "key": "COX-AFRE-D910-5BE7-5309",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T06:23:58.837Z",
+    "deviceId": "",
+    "buyer": "122681529753647",
+    "orderId": "ORD-78B4EC",
+    "createdAt": "2026-12-01T06:23:58.837Z"
   }
 ]
