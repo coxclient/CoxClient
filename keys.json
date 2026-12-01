@@ -78,5 +78,15 @@
     "user": "",
     "orderId": "ORD-2FE98C",
     "createdAt": "2026-12-01T07:33:48.289Z"
+  },
+  {
+    "key": "COX-AFRE-790E-53AD-DD32",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T07:41:49.926Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-BDE563",
+    "createdAt": "2026-12-01T07:41:49.926Z"
   }
 ]
