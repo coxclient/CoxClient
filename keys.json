@@ -188,5 +188,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T14:30:42.174Z"
+  },
+  {
+    "key": "COX-AFRE-AEF3-8304-81F9",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T14:42:53.544Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T14:42:53.534Z"
   }
 ]
