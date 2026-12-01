@@ -208,5 +208,15 @@
     "user": "",
     "orderId": "ORD-AA9000",
     "createdAt": "2026-12-01T18:08:39.682Z"
+  },
+  {
+    "key": "COX-AFRE-991F-1BE6-8A90",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T18:33:40.704Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ORD-791531",
+    "createdAt": "2026-12-01T18:33:40.704Z"
   }
 ]
