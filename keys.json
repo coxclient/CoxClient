@@ -238,5 +238,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-01T23:14:52.215Z"
+  },
+  {
+    "key": "COX-AFRE-0639-0C4F-B675",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2026-12-31T23:15:02.055Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-01T23:15:02.055Z"
   }
 ]
