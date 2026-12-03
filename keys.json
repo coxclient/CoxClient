@@ -288,5 +288,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-03T08:09:12.967Z"
+  },
+  {
+    "key": "COX-AFRE-1107-AF37-B44F",
+    "app": "afresto",
+    "durationDays": 1,
+    "expiresAt": "2026-12-04T08:21:03.183Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-03T08:21:03.175Z"
   }
 ]
