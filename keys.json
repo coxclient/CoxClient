@@ -278,5 +278,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-03T08:08:19.934Z"
+  },
+  {
+    "key": "COX-AFRE-DA8B-51C6-304C",
+    "app": "afresto",
+    "durationDays": 30,
+    "expiresAt": "2027-01-02T08:09:12.976Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-03T08:09:12.967Z"
   }
 ]
