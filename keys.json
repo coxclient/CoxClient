@@ -298,5 +298,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-03T08:21:03.175Z"
+  },
+  {
+    "key": "COX-AFRE-0595-4C87-C649",
+    "app": "afresto",
+    "durationDays": 1,
+    "expiresAt": "2026-12-05T06:13:53.267Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-04T06:13:53.254Z"
   }
 ]
