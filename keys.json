@@ -308,5 +308,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-04T06:13:53.254Z"
+  },
+  {
+    "key": "COX-AFRE-55DF-F385-C65A",
+    "app": "afresto",
+    "durationDays": 1,
+    "expiresAt": "2026-12-06T12:16:55.109Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-05T12:16:55.109Z"
   }
 ]
