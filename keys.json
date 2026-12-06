@@ -318,5 +318,15 @@
     "user": "",
     "orderId": "ADMIN-MANUAL",
     "createdAt": "2026-12-05T12:16:55.109Z"
+  },
+  {
+    "key": "COX-AFRE-A97A-752A-0AB0",
+    "app": "afresto",
+    "durationDays": 1,
+    "expiresAt": "2026-12-07T21:50:59.792Z",
+    "deviceId": "",
+    "user": "",
+    "orderId": "ADMIN-MANUAL",
+    "createdAt": "2026-12-06T21:50:59.792Z"
   }
 ]
